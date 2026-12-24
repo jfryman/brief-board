@@ -1,0 +1,8 @@
+Goal: Check the release notes
+Scope: Draft only
+Non-goals: Publishing
+Acceptance:
+- Verify each example
+Authority: Read only
+Output limits: One paragraph
+Handoff: Review notes
